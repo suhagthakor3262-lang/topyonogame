@@ -1,0 +1,41 @@
+========================================
+TopYonoGame - Admin Panel Setup Guide
+========================================
+
+FILES ADDED:
+- admin/index.html
+- admin/config.yml
+- content/games/ (game data will be stored here)
+- content/home-seo.md
+
+----------------------------------------
+HOW TO ACTIVATE (Important)
+----------------------------------------
+
+1. Push these files to your GitHub repo
+
+2. Enable Identity + Git Gateway:
+   - Netlify pe site open karo
+   - Site settings → Identity → Enable Identity
+   - Identity → Services → Git Gateway → Enable
+   - Identity → Registration → Invite only (recommended)
+
+3. Admin open karo:
+   https://topyonogame.com/admin/
+
+4. Pehli baar invite bhejo (Netlify Identity se)
+   Uske baad login karke games add/edit kar sakte ho
+
+----------------------------------------
+CURRENT LIMITATION
+----------------------------------------
+
+Decap CMS se aap:
+- Naya game data add kar sakte ho
+- Link, image, rating, description change kar sakte ho
+- Pages ka text edit kar sakte ho
+
+FULL automatic HTML page generation ke liye 
+baad mein ek chhota build step (optional) lagana padega.
+
+Abhi ke liye Admin Panel se data manage karna easy ho jayega.
